@@ -1,0 +1,18 @@
+<a class="city-card" href="/city/{{ c.slug }}">
+  <div class="city-card__media">
+    {% set cover = c.attractions[0].image if c.attractions else None %}
+    {% if cover %}
+      <img src="{{ cover }}" alt="{{ c.name }}" loading="lazy">
+    {% else %}
+      <div class="city-card__placeholder">{{ c.name[:1] }}</div>
+    {% endif %}
+  </div>
+  <div class="city-card__body">
+    <div class="row between">
+      <div class="city-card__name">{{ c.name }}</div>
+      <span class="badge badge--accent">{{ c.attractions|length }}</span>
+    </div>
+    <div class="faint">{{ c.region }}</div>
+    <p class="muted city-card__tagline">{{ c.tagline }}</p>
+  </div>
+</a>

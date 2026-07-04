@@ -1,0 +1,7 @@
+<div class="grid grid--cities">
+  {% for c in cities %}
+    {% include "partials/city_card.html" %}
+  {% else %}
+    <div class="empty"><div class="empty__icon">🔍</div>No cities match your search — try a different city or region.</div>
+  {% endfor %}
+</div>

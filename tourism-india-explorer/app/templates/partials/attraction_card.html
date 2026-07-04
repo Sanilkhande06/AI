@@ -1,0 +1,16 @@
+<div class="card attraction-card">
+  <div class="attraction-card__media">
+    {% if a.image %}
+      <img src="{{ a.image }}" alt="{{ a.name }}" loading="lazy">
+    {% else %}
+      <div class="attraction-card__placeholder">{{ a.name }}</div>
+    {% endif %}
+  </div>
+  <div class="card__body">
+    <div class="row between">
+      <div class="card__title">{{ a.name }}</div>
+      <span class="badge badge--accent">{{ a.category|replace('-', ' ') }}</span>
+    </div>
+    <p class="muted mt-1 mb-0">{{ a.description }}</p>
+  </div>
+</div>

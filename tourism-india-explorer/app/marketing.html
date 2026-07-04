@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>India City Explorer — Discover India, city by city</title>
+<meta name="description" content="Search a city in India and see its must-see attractions — photo, description, and category — no ads, no sign-up, no clutter.">
+<meta property="og:title" content="India City Explorer">
+<meta property="og:description" content="Discover India, city by city.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="./og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config = { theme: { extend: { colors: { brand: '#4f46e5' }, fontFamily: { sans: ['Inter','ui-sans-serif','system-ui'] } } } }</script>
+<style>body{font-family:Inter,ui-sans-serif,system-ui}</style>
+</head>
+<body class="bg-[#f7f8fa] text-slate-900">
+
+<nav class="sticky top-0 z-10 bg-white/90 backdrop-blur border-b border-slate-200">
+  <div class="max-w-5xl mx-auto flex items-center justify-between px-6 py-3">
+    <span class="font-semibold">India City Explorer</span>
+    <div class="hidden sm:flex gap-6 text-sm text-slate-600">
+      <a href="#hero" class="hover:text-brand">Home</a>
+      <a href="#features" class="hover:text-brand">Features</a>
+      <a href="#faq" class="hover:text-brand">FAQ</a>
+      <a href="#social" class="hover:text-brand">Share</a>
+    </div>
+    <a href="/" class="text-sm font-medium bg-brand text-white px-4 py-2 rounded-lg hover:opacity-90">Explore Cities</a>
+  </div>
+</nav>
+
+<section id="hero" class="max-w-5xl mx-auto px-6 pt-20 pb-16 text-center">
+  <h1 class="text-4xl sm:text-5xl font-bold tracking-tight">Discover India, city by city.</h1>
+  <p class="mt-4 text-lg text-slate-600 max-w-2xl mx-auto">Search a city, see what's actually worth seeing — no ads, no clutter.</p>
+  <ul class="mt-6 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm font-medium text-slate-700">
+    <li>✓ Curated, not crowdsourced</li>
+    <li>✓ Filter by what you're into</li>
+    <li>✓ Zero sign-up, just browse</li>
+  </ul>
+  <a href="/" class="inline-block mt-8 bg-brand text-white font-semibold px-6 py-3 rounded-lg hover:opacity-90">Explore Cities</a>
+  <p class="mt-3 text-xs text-slate-400">20 cities · ~80 attractions · always free to browse</p>
+</section>
+
+<section id="features" class="max-w-5xl mx-auto px-6 py-16">
+  <h2 class="text-2xl font-bold text-center mb-10">Built for planning, not scrolling</h2>
+  <div class="grid sm:grid-cols-2 gap-6">
+    <div class="bg-white border border-slate-200 rounded-xl p-6">
+      <h3 class="font-semibold mb-1">Live city search</h3>
+      <p class="text-sm text-slate-600">Find your next stop without scrolling a dropdown.</p>
+    </div>
+    <div class="bg-white border border-slate-200 rounded-xl p-6">
+      <h3 class="font-semibold mb-1">Photo + description per attraction</h3>
+      <p class="text-sm text-slate-600">Know what it is and why it's worth your time, at a glance.</p>
+    </div>
+    <div class="bg-white border border-slate-200 rounded-xl p-6">
+      <h3 class="font-semibold mb-1">Category filter</h3>
+      <p class="text-sm text-slate-600">Only want temples, or only nature? Filter and go.</p>
+    </div>
+    <div class="bg-white border border-slate-200 rounded-xl p-6">
+      <h3 class="font-semibold mb-1">20 cities across India</h3>
+      <p class="text-sm text-slate-600">From Ladakh's lakes to Kerala's backwaters, one place to browse it all.</p>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="max-w-3xl mx-auto px-6 py-16">
+  <h2 class="text-2xl font-bold text-center mb-8">FAQ</h2>
+  <div class="space-y-3">
+    <details class="bg-white border border-slate-200 rounded-lg p-4">
+      <summary class="font-medium cursor-pointer">Is this a booking site?</summary>
+      <p class="mt-2 text-sm text-slate-600">No — it's a discovery guide. It shows you what to see, not how to book it.</p>
+    </details>
+    <details class="bg-white border border-slate-200 rounded-lg p-4">
+      <summary class="font-medium cursor-pointer">Do I need an account?</summary>
+      <p class="mt-2 text-sm text-slate-600">No. Everything is open to browse.</p>
+    </details>
+    <details class="bg-white border border-slate-200 rounded-lg p-4">
+      <summary class="font-medium cursor-pointer">How is the list of attractions chosen?</summary>
+      <p class="mt-2 text-sm text-slate-600">Hand-curated, covering well-known, high-value sights across multiple regions of India — not an exhaustive or crowdsourced list.</p>
+    </details>
+    <details class="bg-white border border-slate-200 rounded-lg p-4">
+      <summary class="font-medium cursor-pointer">Will more cities be added?</summary>
+      <p class="mt-2 text-sm text-slate-600">Yes — see the in-app Roadmap page for what's planned.</p>
+    </details>
+  </div>
+</section>
+
+<section id="social" class="max-w-3xl mx-auto px-6 py-16">
+  <h2 class="text-2xl font-bold text-center mb-8">Share it</h2>
+  <div class="space-y-3">
+    <div class="bg-white border border-slate-200 rounded-lg p-4">
+      <span class="text-xs font-semibold text-brand uppercase">X / Twitter</span>
+      <p class="mt-1 text-sm">Planning an India trip and tired of 40 open tabs? Search a city, see the top sights, done. 🧭</p>
+    </div>
+    <div class="bg-white border border-slate-200 rounded-lg p-4">
+      <span class="text-xs font-semibold text-brand uppercase">LinkedIn</span>
+      <p class="mt-1 text-sm">20 Indian cities, one clean list of what's actually worth seeing in each. No ads, no sign-up.</p>
+    </div>
+    <div class="bg-white border border-slate-200 rounded-lg p-4">
+      <span class="text-xs font-semibold text-brand uppercase">Reddit</span>
+      <p class="mt-1 text-sm">Built a small side project: pick a city in India, get its must-see spots with photos and descriptions. Feedback welcome.</p>
+    </div>
+  </div>
+</section>
+
+<footer id="footer" class="border-t border-slate-200 py-10 text-center text-sm text-slate-500">
+  <p class="font-semibold text-slate-700">India City Explorer</p>
+  <p>Discover India, city by city.</p>
+  <p class="mt-2">&copy; 2026 India City Explorer.</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block heading %}Explore India{% endblock %}
+{% block actions %}
+  <span class="htmx-indicator"><span class="spinner"></span></span>
+{% endblock %}
+{% block content %}
+  <div class="card mb-2">
+    <div class="card__body">
+      <div class="field mb-0">
+        <label for="q">Search cities</label>
+        <input class="input" id="q" name="q" type="search" autocomplete="off"
+               placeholder="Try 'Jaipur', 'Kerala', or a region..."
+               value="{{ q }}"
+               hx-get="/partials/cities"
+               hx-trigger="keyup changed delay:300ms, search"
+               hx-target="#city-grid"
+               hx-indicator=".htmx-indicator">
+      </div>
+    </div>
+  </div>
+
+  <div id="city-grid">
+    {% include "partials/city_grid.html" %}
+  </div>
+{% endblock %}

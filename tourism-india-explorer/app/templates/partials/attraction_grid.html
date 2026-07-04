@@ -1,0 +1,7 @@
+<div class="grid grid--attractions">
+  {% for a in attractions %}
+    {% include "partials/attraction_card.html" %}
+  {% else %}
+    <div class="empty"><div class="empty__icon">🧭</div>No attractions in this category yet.</div>
+  {% endfor %}
+</div>

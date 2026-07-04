@@ -1,0 +1,729 @@
+[
+  {
+    "slug": "delhi",
+    "name": "Delhi",
+    "region": "North India",
+    "tagline": "Layers of Mughal, colonial, and modern capital in one city.",
+    "attractions": [
+      {
+        "name": "Red Fort",
+        "slug": "red-fort",
+        "category": "fort",
+        "description": "The Mughal emperors' red sandstone citadel, and the site of India's Independence Day flag-hoisting each year.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Delhi_fort.jpg/330px-Delhi_fort.jpg"
+      },
+      {
+        "name": "Qutub Minar",
+        "slug": "qutub-minar",
+        "category": "monument",
+        "description": "A 73-metre 12th-century victory tower and UNESCO World Heritage Site, the tallest brick minaret in the world.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Qutb_Minar_2022.jpg/330px-Qutb_Minar_2022.jpg"
+      },
+      {
+        "name": "Humayun's Tomb",
+        "slug": "humayuns-tomb",
+        "category": "heritage",
+        "description": "A garden tomb that inspired the Taj Mahal's design, built for the Mughal emperor Humayun.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Tomb_of_Humayun%2C_Delhi.jpg/330px-Tomb_of_Humayun%2C_Delhi.jpg"
+      },
+      {
+        "name": "India Gate",
+        "slug": "india-gate",
+        "category": "monument",
+        "description": "A war memorial arch honoring Indian soldiers, and the city's favorite evening lawn-picnic spot.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/India_Gate_%28All_India_War_Memorial%29.jpg/330px-India_Gate_%28All_India_War_Memorial%29.jpg"
+      },
+      {
+        "name": "Lotus Temple",
+        "slug": "lotus-temple",
+        "category": "temple",
+        "description": "A lotus-shaped Bahá'í House of Worship open to all faiths, known for its striking petal architecture.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/LotusDelhi.jpg/330px-LotusDelhi.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "agra",
+    "name": "Agra",
+    "region": "North India",
+    "tagline": "Home to India's most famous monument to love.",
+    "attractions": [
+      {
+        "name": "Taj Mahal",
+        "slug": "taj-mahal",
+        "category": "monument",
+        "description": "The white marble mausoleum Emperor Shah Jahan built for his wife Mumtaz Mahal — India's most iconic sight.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Taj_Mahal_%28Edited%29.jpeg/330px-Taj_Mahal_%28Edited%29.jpeg"
+      },
+      {
+        "name": "Agra Fort",
+        "slug": "agra-fort",
+        "category": "fort",
+        "description": "A red sandstone Mughal fortress-palace on the Yamuna, from where Shah Jahan could see the Taj he built.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Agra_03-2016_10_Agra_Fort.jpg/330px-Agra_03-2016_10_Agra_Fort.jpg"
+      },
+      {
+        "name": "Fatehpur Sikri",
+        "slug": "fatehpur-sikri",
+        "category": "heritage",
+        "description": "A perfectly preserved Mughal capital city, abandoned decades after it was built due to water shortage.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Fatehput_Sikiri_Buland_Darwaza_gate_2010.jpg/330px-Fatehput_Sikiri_Buland_Darwaza_gate_2010.jpg"
+      },
+      {
+        "name": "Mehtab Bagh",
+        "slug": "mehtab-bagh",
+        "category": "nature",
+        "description": "A moonlit garden across the river from the Taj Mahal, famous for the classic sunset postcard view.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Mehtab_Bagh_facing_Taj_Mahal.JPG/330px-Mehtab_Bagh_facing_Taj_Mahal.JPG"
+      }
+    ]
+  },
+  {
+    "slug": "jaipur",
+    "name": "Jaipur",
+    "region": "North India",
+    "tagline": "Rajasthan's Pink City of forts, palaces, and bazaars.",
+    "attractions": [
+      {
+        "name": "Amber Fort",
+        "slug": "amber-fort",
+        "category": "fort",
+        "description": "A hilltop fort of mirrored halls and courtyards overlooking Maota Lake, once the Rajput capital's seat.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/20191219_Fort_Amber%2C_Amer%2C_Jaipur_0955_9481.jpg/330px-20191219_Fort_Amber%2C_Amer%2C_Jaipur_0955_9481.jpg"
+      },
+      {
+        "name": "Hawa Mahal",
+        "slug": "hawa-mahal",
+        "category": "palace",
+        "description": "The five-story 'Palace of Winds' with 953 latticed windows, built so royal women could watch street life unseen.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg/330px-East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg"
+      },
+      {
+        "name": "City Palace",
+        "slug": "city-palace",
+        "category": "palace",
+        "description": "The former royal residence at Jaipur's heart, still home to the erstwhile royal family, now part museum.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Chandra_Mahal%2C_City_Palace%2C_Jaipur%2C_20191218_0951_9043.jpg/330px-Chandra_Mahal%2C_City_Palace%2C_Jaipur%2C_20191218_0951_9043.jpg"
+      },
+      {
+        "name": "Jantar Mantar",
+        "slug": "jantar-mantar",
+        "category": "monument",
+        "description": "An 18th-century astronomical observatory of giant stone instruments, still astonishingly accurate today.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Jantar_Mantar_at_Jaipur.jpg/330px-Jantar_Mantar_at_Jaipur.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "amritsar",
+    "name": "Amritsar",
+    "region": "North India",
+    "tagline": "The spiritual heart of Sikhism and a border-town spectacle.",
+    "attractions": [
+      {
+        "name": "Golden Temple",
+        "slug": "golden-temple",
+        "category": "temple",
+        "description": "Sikhism's holiest shrine, a gold-plated gurdwara set in a sacred pool, feeding tens of thousands daily for free.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/The_Golden_Temple_of_Amrithsar_7.jpg/330px-The_Golden_Temple_of_Amrithsar_7.jpg"
+      },
+      {
+        "name": "Jallianwala Bagh",
+        "slug": "jallianwala-bagh",
+        "category": "heritage",
+        "description": "A walled garden and memorial to the 1919 massacre, a pivotal and sobering moment in India's independence movement.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Jallianwala_Bagh%2C_Amritsar_01.jpg/330px-Jallianwala_Bagh%2C_Amritsar_01.jpg"
+      },
+      {
+        "name": "Wagah Border",
+        "slug": "wagah-border",
+        "category": "heritage",
+        "description": "The India-Pakistan border crossing famous for its high-energy daily flag-lowering ceremony.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Wagah_border_ceremony2.jpg/330px-Wagah_border_ceremony2.jpg"
+      },
+      {
+        "name": "Durgiana Temple",
+        "slug": "durgiana-temple",
+        "category": "temple",
+        "description": "A silver-doored Hindu temple on a water tank, often called the 'Silver Temple', echoing the Golden Temple's design.",
+        "image": null
+      }
+    ]
+  },
+  {
+    "slug": "varanasi",
+    "name": "Varanasi",
+    "region": "North India",
+    "tagline": "One of the world's oldest living cities, on the banks of the Ganges.",
+    "attractions": [
+      {
+        "name": "Kashi Vishwanath Temple",
+        "slug": "kashi-vishwanath-temple",
+        "category": "temple",
+        "description": "One of the twelve Jyotirlinga shrines to Shiva, and the spiritual center of the entire city.",
+        "image": null
+      },
+      {
+        "name": "Dashashwamedh Ghat",
+        "slug": "dashashwamedh-ghat",
+        "category": "heritage",
+        "description": "Varanasi's main riverfront ghat, where the nightly Ganga Aarti fire ceremony draws huge crowds.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Dasaswamedh_ghat-varanasi_india-andres_larin.jpg/330px-Dasaswamedh_ghat-varanasi_india-andres_larin.jpg"
+      },
+      {
+        "name": "Sarnath",
+        "slug": "sarnath",
+        "category": "heritage",
+        "description": "The deer park where the Buddha gave his first sermon after enlightenment, a major Buddhist pilgrimage site.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Ancient_Buddhist_monasteries_near_Dhamekh_Stupa_Monument_Site%2C_Sarnath.jpg/330px-Ancient_Buddhist_monasteries_near_Dhamekh_Stupa_Monument_Site%2C_Sarnath.jpg"
+      },
+      {
+        "name": "Ramnagar Fort",
+        "slug": "ramnagar-fort",
+        "category": "fort",
+        "description": "The Kashi Naresh's crumbling sandstone fort across the Ganges, still home to a quirky vintage-car museum.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Entrance_area_of_Ramnagar_Fort.jpg/330px-Entrance_area_of_Ramnagar_Fort.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "rishikesh",
+    "name": "Rishikesh",
+    "region": "North India",
+    "tagline": "The Yoga Capital of the World, where the Ganges leaves the Himalayas.",
+    "attractions": [
+      {
+        "name": "Laxman Jhula",
+        "slug": "laxman-jhula",
+        "category": "heritage",
+        "description": "An iron suspension bridge over the Ganges, a postcard image of Rishikesh since 1929.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Rishikesh-Lakshman_Jhula_by_Kaustubh_Nayyar.jpg/330px-Rishikesh-Lakshman_Jhula_by_Kaustubh_Nayyar.jpg"
+      },
+      {
+        "name": "Ram Jhula",
+        "slug": "ram-jhula",
+        "category": "heritage",
+        "description": "A newer suspension bridge linking the ashram-lined banks of the river, busy with pilgrims day and night.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Ramjhula_-_bridge_over_the_Ganga.jpg/330px-Ramjhula_-_bridge_over_the_Ganga.jpg"
+      },
+      {
+        "name": "Triveni Ghat",
+        "slug": "triveni-ghat",
+        "category": "heritage",
+        "description": "Rishikesh's principal bathing ghat, host to a nightly aarti ceremony on the banks of the Ganges.",
+        "image": null
+      },
+      {
+        "name": "Rajaji National Park",
+        "slug": "rajaji-national-park",
+        "category": "nature",
+        "description": "A forested tiger and elephant reserve just outside town, popular for jeep safaris.",
+        "image": null
+      }
+    ]
+  },
+  {
+    "slug": "shimla",
+    "name": "Shimla",
+    "region": "North India",
+    "tagline": "The former summer capital of the British Raj, in the Himalayan foothills.",
+    "attractions": [
+      {
+        "name": "The Ridge",
+        "slug": "the-ridge",
+        "category": "hill-station",
+        "description": "A wide open promenade at the town's center with sweeping Himalayan views and colonial-era buildings.",
+        "image": null
+      },
+      {
+        "name": "Christ Church",
+        "slug": "christ-church",
+        "category": "heritage",
+        "description": "North India's second-oldest church, a neo-Gothic landmark overlooking The Ridge.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Christ_Church%2C_Shimla.jpg/330px-Christ_Church%2C_Shimla.jpg"
+      },
+      {
+        "name": "Jakhu Temple",
+        "slug": "jakhu-temple",
+        "category": "temple",
+        "description": "A hilltop Hanuman temple with a giant statue, reached by a scenic (monkey-populated) trail.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Jakhoo_temple.jpg/330px-Jakhoo_temple.jpg"
+      },
+      {
+        "name": "Kufri",
+        "slug": "kufri",
+        "category": "hill-station",
+        "description": "A small hill town near Shimla known for snow activities in winter and pine-forest views year-round.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Kufri_hills.jpg/330px-Kufri_hills.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "leh",
+    "name": "Leh",
+    "region": "North India",
+    "tagline": "High-altitude Ladakh: stark mountains, blue lakes, and Buddhist monasteries.",
+    "attractions": [
+      {
+        "name": "Pangong Lake",
+        "slug": "pangong-lake",
+        "category": "nature",
+        "description": "A vast high-altitude lake that shifts through shades of blue, straddling the India-China border.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/ISS054-E-7809_-_View_of_Earth_%28cropped%29.jpg/330px-ISS054-E-7809_-_View_of_Earth_%28cropped%29.jpg"
+      },
+      {
+        "name": "Leh Palace",
+        "slug": "leh-palace",
+        "category": "palace",
+        "description": "A nine-story former royal palace overlooking the town, modeled on the Potala Palace in Lhasa.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Leh_Palace_2011.jpg/330px-Leh_Palace_2011.jpg"
+      },
+      {
+        "name": "Thiksey Monastery",
+        "slug": "thiksey-monastery",
+        "category": "heritage",
+        "description": "A cliffside Buddhist monastery often compared to Lhasa's Potala Palace for its tiered architecture.",
+        "image": null
+      },
+      {
+        "name": "Nubra Valley",
+        "slug": "nubra-valley",
+        "category": "nature",
+        "description": "A high-desert valley of sand dunes and double-humped camels, reached over one of the world's highest motorable passes.",
+        "image": null
+      }
+    ]
+  },
+  {
+    "slug": "udaipur",
+    "name": "Udaipur",
+    "region": "West India",
+    "tagline": "The City of Lakes, ringed by palaces and the Aravalli hills.",
+    "attractions": [
+      {
+        "name": "City Palace",
+        "slug": "city-palace",
+        "category": "palace",
+        "description": "A sprawling lakeside palace complex built over four centuries, blending Rajput and Mughal styles.",
+        "image": null
+      },
+      {
+        "name": "Lake Pichola",
+        "slug": "lake-pichola",
+        "category": "nature",
+        "description": "An artificial lake at the city's heart, dotted with palace islands and framed by ghats and hills.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Udaipur_Lake_India.JPG/330px-Udaipur_Lake_India.JPG"
+      },
+      {
+        "name": "Jag Mandir",
+        "slug": "jag-mandir",
+        "category": "palace",
+        "description": "A domed palace on its own island in Lake Pichola, once a refuge for a young Mughal prince.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/JagMandir.jpg/330px-JagMandir.jpg"
+      },
+      {
+        "name": "Saheliyon ki Bari",
+        "slug": "saheliyon-ki-bari",
+        "category": "nature",
+        "description": "A garden of fountains and marble kiosks built for the queens' attendants to relax by the water.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Saheliyon-ki-Bari_Fountain.JPG/330px-Saheliyon-ki-Bari_Fountain.JPG"
+      }
+    ]
+  },
+  {
+    "slug": "mumbai",
+    "name": "Mumbai",
+    "region": "West India",
+    "tagline": "India's financial capital, where colonial landmarks meet the Arabian Sea.",
+    "attractions": [
+      {
+        "name": "Gateway of India",
+        "slug": "gateway-of-india",
+        "category": "monument",
+        "description": "A basalt arch built to commemorate a royal visit, now Mumbai's most photographed waterfront landmark.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Mumbai_03-2016_30_Gateway_of_India.jpg/330px-Mumbai_03-2016_30_Gateway_of_India.jpg"
+      },
+      {
+        "name": "Marine Drive",
+        "slug": "marine-drive",
+        "category": "heritage",
+        "description": "A sweeping bayfront boulevard nicknamed the 'Queen's Necklace' for its curve of lights at night.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Mumbai_03-2016_27_skyline_at_Marine_Drive.jpg/330px-Mumbai_03-2016_27_skyline_at_Marine_Drive.jpg"
+      },
+      {
+        "name": "Elephanta Caves",
+        "slug": "elephanta-caves",
+        "category": "heritage",
+        "description": "Ancient rock-cut cave temples dedicated to Shiva, on an island a short ferry ride from the Gateway.",
+        "image": null
+      },
+      {
+        "name": "Chhatrapati Shivaji Maharaj Terminus",
+        "slug": "chhatrapati-shivaji-maharaj-terminus",
+        "category": "heritage",
+        "description": "A UNESCO-listed Victorian Gothic railway station, still one of India's busiest train stations.",
+        "image": null
+      }
+    ]
+  },
+  {
+    "slug": "goa",
+    "name": "Goa",
+    "region": "West India",
+    "tagline": "Beaches, Portuguese heritage, and a famously laid-back pace.",
+    "attractions": [
+      {
+        "name": "Baga Beach",
+        "slug": "baga-beach",
+        "category": "beach",
+        "description": "One of North Goa's liveliest beaches, lined with shacks, water sports, and sunset crowds.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Baga_Beach%2C_Calangute%2C_Goa.jpg/330px-Baga_Beach%2C_Calangute%2C_Goa.jpg"
+      },
+      {
+        "name": "Basilica of Bom Jesus",
+        "slug": "basilica-of-bom-jesus",
+        "category": "heritage",
+        "description": "A UNESCO World Heritage baroque church holding the remains of St. Francis Xavier.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Front_Elevation_of_Basilica_of_Bom_Jesus.jpg/330px-Front_Elevation_of_Basilica_of_Bom_Jesus.jpg"
+      },
+      {
+        "name": "Fort Aguada",
+        "slug": "fort-aguada",
+        "category": "fort",
+        "description": "A 17th-century Portuguese sea fort and lighthouse guarding the mouth of the Mandovi river.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Fort_aguada.jpg/330px-Fort_aguada.jpg"
+      },
+      {
+        "name": "Dudhsagar Falls",
+        "slug": "dudhsagar-falls",
+        "category": "nature",
+        "description": "A four-tiered waterfall on the Goa-Karnataka border, among India's tallest, best seen after monsoon.",
+        "image": null
+      }
+    ]
+  },
+  {
+    "slug": "ahmedabad",
+    "name": "Ahmedabad",
+    "region": "West India",
+    "tagline": "Gujarat's UNESCO World Heritage City of stepwells and Gandhian history.",
+    "attractions": [
+      {
+        "name": "Sabarmati Ashram",
+        "slug": "sabarmati-ashram",
+        "category": "heritage",
+        "description": "Mahatma Gandhi's riverside residence for over a decade, and the starting point of the 1930 Salt March.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/GANDHI_ASHRAM_03.jpg/330px-GANDHI_ASHRAM_03.jpg"
+      },
+      {
+        "name": "Adalaj Stepwell",
+        "slug": "adalaj-stepwell",
+        "category": "heritage",
+        "description": "An intricately carved five-story stepwell, engineered to keep water — and visitors — cool.",
+        "image": null
+      },
+      {
+        "name": "Sidi Saiyyed Mosque",
+        "slug": "sidi-saiyyed-mosque",
+        "category": "heritage",
+        "description": "A 16th-century mosque famous for its filigree stone latticework 'tree of life' window.",
+        "image": null
+      },
+      {
+        "name": "Kankaria Lake",
+        "slug": "kankaria-lake",
+        "category": "nature",
+        "description": "A polygonal lake ringed by gardens, a zoo, and a lively walking promenade in the city's south.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Kankaria_Carnival_2_Ahmedabad.JPG/330px-Kankaria_Carnival_2_Ahmedabad.JPG"
+      }
+    ]
+  },
+  {
+    "slug": "chennai",
+    "name": "Chennai",
+    "region": "South India",
+    "tagline": "A gateway to Tamil culture, temples, and the Bay of Bengal.",
+    "attractions": [
+      {
+        "name": "Marina Beach",
+        "slug": "marina-beach",
+        "category": "beach",
+        "description": "One of the world's longest urban beaches, a sprawling promenade for evening walks and street food.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Chennai_-_bird%27s-eye_view.jpg/330px-Chennai_-_bird%27s-eye_view.jpg"
+      },
+      {
+        "name": "Kapaleeshwarar Temple",
+        "slug": "kapaleeshwarar-temple",
+        "category": "temple",
+        "description": "A vividly painted Dravidian-style temple to Shiva, its towering gopuram a Mylapore landmark.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Kapaleeswarar1.jpg/330px-Kapaleeswarar1.jpg"
+      },
+      {
+        "name": "Fort St. George",
+        "slug": "fort-st.-george",
+        "category": "fort",
+        "description": "The first English fortress in India, now housing a museum of colonial-era artifacts.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Fort_St._George%2C_Chennai_2.jpg/330px-Fort_St._George%2C_Chennai_2.jpg"
+      },
+      {
+        "name": "San Thome Church",
+        "slug": "san-thome-church",
+        "category": "heritage",
+        "description": "A neo-Gothic basilica built over the tomb of St. Thomas the Apostle.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Santhome_Basilica.jpg/330px-Santhome_Basilica.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "mysuru",
+    "name": "Mysuru",
+    "region": "South India",
+    "tagline": "The City of Palaces, famed for its Dasara festival lights.",
+    "attractions": [
+      {
+        "name": "Mysore Palace",
+        "slug": "mysore-palace",
+        "category": "palace",
+        "description": "An opulent Indo-Saracenic royal palace, illuminated by nearly 100,000 bulbs on Sundays and festivals.",
+        "image": null
+      },
+      {
+        "name": "Chamundi Hill",
+        "slug": "chamundi-hill",
+        "category": "hill-station",
+        "description": "A temple-topped hill overlooking the city, reached by a thousand-step stone stairway.",
+        "image": null
+      },
+      {
+        "name": "Brindavan Gardens",
+        "slug": "brindavan-gardens",
+        "category": "nature",
+        "description": "Terraced gardens below the Krishna Raja Sagara dam, known for musical fountain shows.",
+        "image": null
+      },
+      {
+        "name": "St. Philomena's Cathedral",
+        "slug": "st.-philomenas-cathedral",
+        "category": "heritage",
+        "description": "A twin-spired neo-Gothic cathedral, one of the tallest churches in India.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/India_-_St._Philomena%27s_Church_02.jpg/330px-India_-_St._Philomena%27s_Church_02.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "hampi",
+    "name": "Hampi",
+    "region": "South India",
+    "tagline": "The boulder-strewn ruins of a once-great Vijayanagara Empire capital.",
+    "attractions": [
+      {
+        "name": "Virupaksha Temple",
+        "slug": "virupaksha-temple",
+        "category": "temple",
+        "description": "A still-active temple complex dating to the 7th century, Hampi's spiritual and visual anchor.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Complex_of_Virupaksha_Temple%2C_Hampi_%2804%29.jpg/330px-Complex_of_Virupaksha_Temple%2C_Hampi_%2804%29.jpg"
+      },
+      {
+        "name": "Vittala Temple",
+        "slug": "vittala-temple",
+        "category": "heritage",
+        "description": "Home to the iconic stone chariot and musical pillars, Hampi's most photographed ruin.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/View_of_the_Virupaksha_temple_gopura_from_Hemakuta_hill_2.JPG/330px-View_of_the_Virupaksha_temple_gopura_from_Hemakuta_hill_2.JPG"
+      },
+      {
+        "name": "Lotus Mahal",
+        "slug": "lotus-mahal",
+        "category": "heritage",
+        "description": "A symmetrical two-story pavilion blending Hindu and Islamic architectural styles.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Flat_elevation_of_Lotus_Mahal%2C_Hampi_%28Closeup%29.jpg/330px-Flat_elevation_of_Lotus_Mahal%2C_Hampi_%28Closeup%29.jpg"
+      },
+      {
+        "name": "Matanga Hill",
+        "slug": "matanga-hill",
+        "category": "hill-station",
+        "description": "The highest point in Hampi, best climbed before dawn for a sunrise view over the ruined city.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Enroute_to_Matanga_hills%2C_Hampi.jpg/330px-Enroute_to_Matanga_hills%2C_Hampi.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "kochi",
+    "name": "Kochi",
+    "region": "South India",
+    "tagline": "A spice-trade port city layered with Portuguese, Dutch, and British history.",
+    "attractions": [
+      {
+        "name": "Chinese Fishing Nets",
+        "slug": "chinese-fishing-nets",
+        "category": "heritage",
+        "description": "Giant cantilevered fishing nets on the Fort Kochi shoreline, believed to date from 14th-century traders.",
+        "image": null
+      },
+      {
+        "name": "Fort Kochi",
+        "slug": "fort-kochi",
+        "category": "heritage",
+        "description": "A walkable old quarter of colonial bungalows, cafes, and street art along the harbor.",
+        "image": null
+      },
+      {
+        "name": "Mattancherry Palace",
+        "slug": "mattancherry-palace",
+        "category": "palace",
+        "description": "A Portuguese-built, Dutch-renovated palace famous for its Hindu mythological murals.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Mattancherry_Palace_DSC_0899.JPG/330px-Mattancherry_Palace_DSC_0899.JPG"
+      },
+      {
+        "name": "Paradesi Synagogue",
+        "slug": "paradesi-synagogue",
+        "category": "heritage",
+        "description": "The oldest active synagogue in the Commonwealth, at the heart of Kochi's historic Jew Town.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Jewish_synagouge_kochi_india.jpg/330px-Jewish_synagouge_kochi_india.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "puducherry",
+    "name": "Puducherry",
+    "region": "South India",
+    "tagline": "A former French colony with pastel streets and a quiet seafront.",
+    "attractions": [
+      {
+        "name": "White Town",
+        "slug": "white-town",
+        "category": "heritage",
+        "description": "The old French Quarter of mustard-and-white villas, bougainvillea, and car-free morning streets.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Eglise_de_Notre_Dame_des_Anges_-_our_Lady_of_Holy_Angels_-_Pondicherry.JPG/330px-Eglise_de_Notre_Dame_des_Anges_-_our_Lady_of_Holy_Angels_-_Pondicherry.JPG"
+      },
+      {
+        "name": "Auroville",
+        "slug": "auroville",
+        "category": "heritage",
+        "description": "An experimental 'universal township' built around the golden geodesic Matrimandir.",
+        "image": null
+      },
+      {
+        "name": "Sri Aurobindo Ashram",
+        "slug": "sri-aurobindo-ashram",
+        "category": "heritage",
+        "description": "A serene spiritual community founded around the teachings of Sri Aurobindo and The Mother.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/The-Mothers-Symbol.png"
+      },
+      {
+        "name": "Basilica of the Sacred Heart of Jesus",
+        "slug": "basilica-of-the-sacred-heart-of-jesus",
+        "category": "heritage",
+        "description": "A Gothic-revival church with striking stained glass, one of Puducherry's oldest Christian landmarks.",
+        "image": null
+      }
+    ]
+  },
+  {
+    "slug": "bengaluru",
+    "name": "Bengaluru",
+    "region": "South India",
+    "tagline": "India's Garden City and tech capital, with pockets of old Bangalore charm.",
+    "attractions": [
+      {
+        "name": "Lalbagh Botanical Garden",
+        "slug": "lalbagh-botanical-garden",
+        "category": "nature",
+        "description": "A 240-acre botanical garden laid out under Hyder Ali, home to a landmark glasshouse.",
+        "image": null
+      },
+      {
+        "name": "Bangalore Palace",
+        "slug": "bangalore-palace",
+        "category": "palace",
+        "description": "A Tudor-style palace built by the Wadiyar royal family, complete with fortified towers.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Bangalore_Mysore_Maharaja_Palace.jpg/330px-Bangalore_Mysore_Maharaja_Palace.jpg"
+      },
+      {
+        "name": "Cubbon Park",
+        "slug": "cubbon-park",
+        "category": "nature",
+        "description": "A sprawling 19th-century park in the city center, threading together museums and monuments.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Cubbon_Park_W.jpg/330px-Cubbon_Park_W.jpg"
+      },
+      {
+        "name": "ISKCON Temple",
+        "slug": "iskcon-temple",
+        "category": "temple",
+        "description": "One of the largest ISKCON temple complexes in the world, atop a hill in Rajajinagar.",
+        "image": null
+      }
+    ]
+  },
+  {
+    "slug": "kolkata",
+    "name": "Kolkata",
+    "region": "East India",
+    "tagline": "The former capital of British India, steeped in colonial and cultural history.",
+    "attractions": [
+      {
+        "name": "Victoria Memorial",
+        "slug": "victoria-memorial",
+        "category": "heritage",
+        "description": "A grand white marble monument and museum built in memory of Queen Victoria.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Victoria_Memorial_situated_in_Kolkata.jpg/330px-Victoria_Memorial_situated_in_Kolkata.jpg"
+      },
+      {
+        "name": "Howrah Bridge",
+        "slug": "howrah-bridge",
+        "category": "monument",
+        "description": "One of the busiest cantilever bridges in the world, an enduring symbol of Kolkata.",
+        "image": null
+      },
+      {
+        "name": "Dakshineswar Kali Temple",
+        "slug": "dakshineswar-kali-temple",
+        "category": "temple",
+        "description": "A riverside temple to Kali on the Hooghly, linked to the mystic Ramakrishna Paramahamsa.",
+        "image": null
+      },
+      {
+        "name": "Indian Museum",
+        "slug": "indian-museum",
+        "category": "museum",
+        "description": "The oldest and largest museum in India, holding rare art, fossil, and antiquities collections.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Indian_Museum%2C_Courtyard%2C_Kolkata%2C_India.jpg/330px-Indian_Museum%2C_Courtyard%2C_Kolkata%2C_India.jpg"
+      }
+    ]
+  },
+  {
+    "slug": "darjeeling",
+    "name": "Darjeeling",
+    "region": "East India",
+    "tagline": "Misty tea gardens and Himalayan views in West Bengal's hills.",
+    "attractions": [
+      {
+        "name": "Tiger Hill",
+        "slug": "tiger-hill",
+        "category": "hill-station",
+        "description": "A pre-dawn viewpoint famous for sunrise light striking Kanchenjunga, the world's third-highest peak.",
+        "image": null
+      },
+      {
+        "name": "Darjeeling Himalayan Railway",
+        "slug": "darjeeling-himalayan-railway",
+        "category": "heritage",
+        "description": "The UNESCO-listed 'Toy Train', a narrow-gauge steam railway winding through the hills since 1881.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Ministry_of_Railways_India.svg/330px-Ministry_of_Railways_India.svg.png"
+      },
+      {
+        "name": "Batasia Loop",
+        "slug": "batasia-loop",
+        "category": "hill-station",
+        "description": "A spiral railway loop and war memorial garden with panoramic mountain views.",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Batasia_Loop_War_Memorial_with_Kanchanjunga.jpg/330px-Batasia_Loop_War_Memorial_with_Kanchanjunga.jpg"
+      },
+      {
+        "name": "Padmaja Naidu Himalayan Zoological Park",
+        "slug": "padmaja-naidu-himalayan-zoological-park",
+        "category": "nature",
+        "description": "A high-altitude zoo specializing in Himalayan wildlife, including the red panda and snow leopard.",
+        "image": "https://upload.wikimedia.org/wikipedia/en/9/9a/Padmaja_Naidu_Himalayan_Zoological_Park_logo.png"
+      }
+    ]
+  }
+]

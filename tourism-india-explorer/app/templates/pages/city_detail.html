@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}{{ city.name }} — {{ app_name }}{% endblock %}
+{% block heading %}{{ city.name }}{% endblock %}
+{% block actions %}
+  <a class="btn btn--ghost btn--sm" href="/">&larr; All cities</a>
+{% endblock %}
+{% block content %}
+  <div class="card mb-2">
+    <div class="card__body">
+      <p class="muted mb-2">{{ city.tagline }} &middot; {{ city.region }}</p>
+      <div class="row wrap">
+        <button class="btn btn--sm chip active" data-category="all"
+                hx-get="/partials/attractions?city={{ city.slug }}&category=all"
+                hx-target="#attraction-grid">All</button>
+        {% for cat in categories %}
+          {% if city.attractions|selectattr('category', 'equalto', cat)|list %}
+            <button class="btn btn--sm chip" data-category="{{ cat }}"
+                    hx-get="/partials/attractions?city={{ city.slug }}&category={{ cat }}"
+                    hx-target="#attraction-grid">{{ cat|replace('-', ' ')|capitalize }}</button>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+
+  <div id="attraction-grid">
+    {% include "partials/attraction_grid.html" %}
+  </div>
+{% endblock %}
