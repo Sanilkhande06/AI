@@ -9,6 +9,10 @@ A collection of AI-built projects, one per subfolder.
   search and category filtering. FastAPI + HTMX, no database. Built end-to-end (docs +
   code) via the `aina-skill` pipeline. See its own README for setup and the full document
   set (braindoc, SOW, PRD, dev notes, marketing, ops runbook).
+- [`motion-mimic-app/`](motion-mimic-app/) — **Motion Mimic**: captures your motion from
+  a webcam (MediaPipe PoseLandmarker, WASM-accelerated) and mimics it in real time with
+  an animated 3D character (Three.js, procedural rig, no external avatar assets).
+  Vite + TypeScript, runs entirely client-side.
 
 ## Adding a new project
 

@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Motion Mimic</title>
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        background: #0b0d12;
+        font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+        overflow: hidden;
+      }
+      #app {
+        position: relative;
+        width: 100vw;
+        height: 100vh;
+      }
+      #scene-canvas {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        display: block;
+      }
+      #webcam-wrap {
+        position: absolute;
+        bottom: 16px;
+        right: 16px;
+        width: 220px;
+        height: 165px;
+        border-radius: 10px;
+        border: 2px solid #2c3140;
+        overflow: hidden;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+        background: #000;
+      }
+      #webcam-video,
+      #landmark-overlay {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+      }
+      #webcam-video {
+        object-fit: cover;
+        transform: scaleX(-1);
+      }
+      #landmark-overlay {
+        pointer-events: none;
+        display: none;
+      }
+      #landmark-overlay.visible {
+        display: block;
+      }
+      #hud {
+        position: absolute;
+        top: 16px;
+        left: 16px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        z-index: 10;
+      }
+      #hud button {
+        background: #1b6cff;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        padding: 10px 16px;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        width: fit-content;
+      }
+      #hud button:hover {
+        background: #3a80ff;
+      }
+      #hud button:disabled {
+        background: #33384a;
+        cursor: not-allowed;
+      }
+      #hud label {
+        color: #c7cbd6;
+        font-size: 13px;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        background: rgba(20, 22, 30, 0.6);
+        padding: 6px 10px;
+        border-radius: 8px;
+        width: fit-content;
+      }
+      #hud select {
+        background: #1b1e28;
+        color: #e4e6ee;
+        border: 1px solid #2c3140;
+        border-radius: 6px;
+        padding: 3px 6px;
+        font-size: 13px;
+      }
+      #hud .hint {
+        color: #6f7688;
+        font-size: 11px;
+      }
+      #status {
+        color: #9aa2b4;
+        font-size: 12px;
+        background: rgba(20, 22, 30, 0.6);
+        padding: 6px 10px;
+        border-radius: 8px;
+        max-width: 280px;
+        line-height: 1.4;
+      }
+      #status .fps {
+        color: #7fffa0;
+        font-weight: 600;
+      }
+      #status .warn {
+        color: #ffb454;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="scene-canvas"></canvas>
+      <div id="webcam-wrap">
+        <video id="webcam-video" autoplay playsinline muted></video>
+        <canvas id="landmark-overlay"></canvas>
+      </div>
+      <div id="hud">
+        <button id="start-btn">Start camera</button>
+        <label
+          >Avatar
+          <select id="avatar-select">
+            <option value="humanoid">Humanoid</option>
+            <option value="robot">Robot</option>
+            <option value="neon">Neon</option>
+          </select>
+        </label>
+        <label
+          >Tracking quality
+          <select id="quality-select">
+            <option value="fast">Fast (lite model)</option>
+            <option value="accurate" selected>Accurate (full model)</option>
+          </select>
+        </label>
+        <label><input id="mirror-toggle" type="checkbox" checked /> Mirror mode</label>
+        <label><input id="overlay-toggle" type="checkbox" /> Show skeleton overlay</label>
+        <div class="hint">Quality change applies on next "Start camera".</div>
+        <div id="status">Click "Start camera" and allow webcam access.</div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
